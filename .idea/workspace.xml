@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AgentSessionsTreeProjectOrder">{}</component>
+  <component name="AirWorkflowSchedules">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9ddaa5e7-fa6a-4af6-a3d9-49559059a093" name="Changes" comment="created the basic structure behind a maze game" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Jordon729&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Jordon729/Maze-Game-in-Java",
+    "accountId": "19b326cf-a332-4f0c-acb7-403a2e46d3ab"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="2.2326566782639494" />
+      <entry key="MS500" value="4.852724231408945" />
+      <entry key="S2" value="9.495563054128988" />
+      <entry key="S5" value="15.751350203263804" />
+      <entry key="S10" value="21.068707101682715" />
+      <entry key="S30" value="28.9455240238705" />
+      <entry key="S60" value="32.96550033525729" />
+      <entry key="M2" value="36.84184829534529" />
+      <entry key="M5" value="48.2993380354391" />
+      <entry key="M10" value="69.16558821561433" />
+      <entry key="M15" value="89.14435484280747" />
+      <entry key="M30" value="152.2925760720841" />
+      <entry key="H1" value="277.16421532784074" />
+      <entry key="H2" value="437.1883225012684" />
+      <entry key="H4" value="579.1205092623177" />
+      <entry key="D1" value="792.7062057735392" />
+      <entry key="W1" value="853.5531095453688" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="7.045442196408163E-95" />
+      <entry key="S5" value="3.299009831346941E-38" />
+      <entry key="S10" value="2.616201168831051E-19" />
+      <entry key="S30" value="1.187310486522232E-6" />
+      <entry key="S60" value="0.001986740860731828" />
+      <entry key="M2" value="0.10028852322165631" />
+      <entry key="M5" value="1.6590534166829423" />
+      <entry key="M10" value="6.1766293968946435" />
+      <entry key="M15" value="11.146588670145883" />
+      <entry key="M30" value="25.116684463953803" />
+      <entry key="H1" value="45.74982050291773" />
+      <entry key="H2" value="67.73792084988635" />
+      <entry key="H4" value="85.40251422551162" />
+      <entry key="D1" value="108.85750352603806" />
+      <entry key="W1" value="114.88993277488262" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.1139266145228404" />
+      <entry key="MS500" value="4.783067971084654" />
+      <entry key="S2" value="9.46749858843638" />
+      <entry key="S5" value="15.731978190340651" />
+      <entry key="S10" value="21.05466014549756" />
+      <entry key="S30" value="28.9383350139083" />
+      <entry key="S60" value="32.96308058526326" />
+      <entry key="M2" value="36.93649783110683" />
+      <entry key="M5" value="49.93754151126861" />
+      <entry key="M10" value="75.306214365979" />
+      <entry key="M15" value="100.24789218272309" />
+      <entry key="M30" value="177.35767889991752" />
+      <entry key="H1" value="322.86157557460234" />
+      <entry key="H2" value="504.88419023193273" />
+      <entry key="H4" value="664.4953130298579" />
+      <entry key="D1" value="901.5575417449649" />
+      <entry key="W1" value="968.4421023415721" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3O7kzGr8SweOAiej57eGAYHpwjp" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "Application.Unnamed.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/tongj/OneDrive/Documents/BasicPlatformerReal/src/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Unnamed" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="Maze-Game-Pure-Java" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9ddaa5e7-fa6a-4af6-a3d9-49559059a093" name="Changes" comment="" />
+      <created>1798502257053</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798502257053</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="created the basic structure behind a maze game" />
+    <option name="LAST_COMMIT_MESSAGE" value="created the basic structure behind a maze game" />
+  </component>
+</project>
